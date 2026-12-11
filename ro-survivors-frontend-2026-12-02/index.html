@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" translate="no" data-game-mode="standalone">
+<html lang="zh-Hant" translate="no" data-game-mode="standalone">
   <head>
     <meta charset="UTF-8" />
     <!-- el juego trae su propio inglés: el traductor del navegador rompía textos («+1 VIT» salía como «+1 years») -->
@@ -222,7 +222,7 @@
     </div>
 
     <div id="charselect" class="overlay menu hidden">
-      <div class="brand"><div class="brand-name"><span>天外</span><b>倖存者</b></div><small>Un survivors con elementos de Tianwai Online</small></div>
+      <div class="brand"><div class="brand-name"><span>天外</span><b>倖存者</b></div><small>天外 Online 元素生存動作遊戲</small></div>
       <div class="ro-window select-window">
         <div class="ro-title">Selección de personaje</div>
         <div id="save-transfer-actions" class="hidden">
@@ -769,90 +769,90 @@
       <div class="sp-motes"></div>
       <div class="sp-logo">
         <div class="sp-logo-name"><img class="sp-logo-img" src="./splash/tianwai-logo.png" alt="天外倖存者" width="800" height="550" /><noscript><span>天外</span><b>倖存者</b></noscript></div>
-        <small>Un survivors con elementos de Tianwai Online</small>
+        <small>天外 Online 元素生存動作遊戲</small>
         <div class="sp-tags"><span class="sp-tag">BETA</span><span class="sp-tag light">kndk1017.github.io/mystina-survivors</span></div>
       </div>
       <div class="ro-window sp-card">
-        <div class="ro-title">Geffen te espera</div>
+        <div class="ro-title">京城等你來</div>
         <div class="ro-body">
           <div class="sp-tabs" role="tablist">
-            <button role="tab" data-sp-tab="guest" class="active">Invitado</button>
-            <button role="tab" data-sp-tab="login">Entrar</button>
-            <button role="tab" data-sp-tab="register">Crear cuenta</button>
+            <button role="tab" data-sp-tab="guest" class="active">訪客</button>
+            <button role="tab" data-sp-tab="login">登入</button>
+            <button role="tab" data-sp-tab="register">建立帳戶</button>
           </div>
           <!-- invitado: la partida vive en este navegador, como hasta ahora -->
           <div class="sp-pane" data-sp-pane="guest">
-            <div class="sp-feat"><img src="assets/items/1101.png" alt="" />Elige job, empuña tu arma y aguanta la horda. Sin descargas.</div>
-            <div class="sp-feat"><img src="assets/items/501.png" alt="" />Tus personajes y su equipo se guardan en tu cuenta.</div>
-            <div class="sp-feat"><img src="assets/items/2220.png" alt="" />A comerciar en la plaza y a jugar con tus personajes desde cualquier sitio.</div>
+            <div class="sp-feat"><img src="assets/items/1101.png" alt="" />選擇職業，拿起武器，抵擋一波波妖怪。免下載。</div>
+            <div class="sp-feat"><img src="assets/items/501.png" alt="" />角色和裝備會儲存在你的帳戶。</div>
+            <div class="sp-feat"><img src="assets/items/2220.png" alt="" />可以在市集交易，隨時隨地用你的角色遊玩。</div>
             <div class="sp-start-actions">
-              <button class="ro-btn primary sp-submit" id="sp-play" disabled><i class="sp-fill"></i><span>Cargando…</span></button>
+              <button class="ro-btn primary sp-submit" id="sp-play" disabled><i class="sp-fill"></i><span>載入中…</span></button>
               <button class="ro-btn sp-submit" id="sp-town" type="button" lang="zh-Hant" disabled>南門組隊聊天</button>
             </div>
             <!-- con la sesión de una cuenta guardada: cerrarla y volver a Invitado / Entrar / Crear cuenta -->
-            <button class="ro-btn small sp-leave hidden" id="sp-leave" type="button">Salir</button>
+            <button class="ro-btn small sp-leave hidden" id="sp-leave" type="button">離開</button>
           </div>
           <!-- cuentas (usuario + contraseña, sin email): account.ts -->
           <form class="sp-pane hidden" data-sp-pane="login" id="sp-login" autocomplete="on">
             <fieldset class="sp-form">
-              <label class="sp-field">Usuario <input name="username" autocomplete="username" maxlength="16" spellcheck="false" /></label>
-              <label class="sp-field">Contraseña <input name="password" type="password" autocomplete="current-password" /></label>
+              <label class="sp-field">用戶名稱 <input name="username" autocomplete="username" maxlength="16" spellcheck="false" /></label>
+              <label class="sp-field">密碼 <input name="password" type="password" autocomplete="current-password" /></label>
               <div class="sp-error" aria-live="polite"></div>
-              <button class="ro-btn primary sp-submit" type="submit">Entrar</button>
+              <button class="ro-btn primary sp-submit" type="submit">登入</button>
             </fieldset>
-            <button class="sp-link" type="button" id="sp-forgot">¿Has olvidado la contraseña?</button>
+            <button class="sp-link" type="button" id="sp-forgot">忘記密碼？</button>
           </form>
           <!-- contraseña olvidada (no es una pestaña: se llega desde Entrar): usuario + las 5 preguntas de seguridad -->
           <div class="sp-pane hidden" data-sp-pane="recover">
             <!-- paso 1: usuario + las 5 respuestas (3 intentos fallidos por cuenta cada 7 días) -->
             <form id="sp-recover" autocomplete="off">
               <fieldset class="sp-form">
-                <small class="sp-note rq-help">Contesta las 5 preguntas de seguridad de tu cuenta. Si aciertas, podrás poner una contraseña nueva. Tienes 3 intentos a la semana.</small>
-                <label class="sp-field">Usuario <input name="username" autocomplete="username" maxlength="16" spellcheck="false" /></label>
+                <small class="sp-note rq-help">請回答帳戶的 5 條安全問題。答對後可以設定新密碼。每週有 3 次嘗試機會。</small>
+                <label class="sp-field">用戶名稱 <input name="username" autocomplete="username" maxlength="16" spellcheck="false" /></label>
                 <div class="rq-list" data-questions></div>
                 <div class="sp-error" aria-live="polite"></div>
-                <button class="ro-btn primary sp-submit" type="submit">Comprobar respuestas</button>
+                <button class="ro-btn primary sp-submit" type="submit">檢查答案</button>
               </fieldset>
             </form>
             <!-- paso 2: respuestas correctas → contraseña nueva, dos veces -->
             <form id="sp-reset" class="hidden" autocomplete="on">
               <fieldset class="sp-form">
-                <div class="sp-ok">Respuestas correctas. Elige tu contraseña nueva.</div>
+                <div class="sp-ok">答案正確。請選擇新密碼。</div>
                 <input name="username" autocomplete="username" hidden />
-                <label class="sp-field">Contraseña nueva <input name="password" type="password" autocomplete="new-password" minlength="8" /></label>
-                <label class="sp-field">Repite la contraseña <input name="password2" type="password" autocomplete="new-password" minlength="8" /></label>
+                <label class="sp-field">新密碼 <input name="password" type="password" autocomplete="new-password" minlength="8" /></label>
+                <label class="sp-field">再次輸入密碼 <input name="password2" type="password" autocomplete="new-password" minlength="8" /></label>
                 <div class="sp-error" aria-live="polite"></div>
-                <button class="ro-btn primary sp-submit" type="submit">Guardar y entrar</button>
+                <button class="ro-btn primary sp-submit" type="submit">儲存並登入</button>
               </fieldset>
             </form>
-            <button class="sp-link" type="button" id="sp-recover-back">Volver</button>
+            <button class="sp-link" type="button" id="sp-recover-back">返回</button>
           </div>
           <form class="sp-pane hidden" data-sp-pane="register" id="sp-register" autocomplete="on">
             <fieldset class="sp-form">
               <!-- desde el 12/11 no se juega de invitado (splash.ts needAccount): con uno de antes en este navegador, este aviso -->
-              <div class="sp-ok hidden" id="sp-guest-note">Ya no se puede jugar como invitado. Crea tu cuenta y conservarás todo tu progreso.</div>
-              <label class="sp-field">Usuario <input name="username" autocomplete="username" maxlength="16" spellcheck="false" /></label>
-              <label class="sp-field">Contraseña <input name="password" type="password" autocomplete="new-password" minlength="8" /></label>
-              <label class="sp-field">Repite la contraseña <input name="password2" type="password" autocomplete="new-password" minlength="8" /></label>
+              <div class="sp-ok hidden" id="sp-guest-note">現時不能以訪客身份遊玩。請建立帳戶，保留所有進度。</div>
+              <label class="sp-field">用戶名稱 <input name="username" autocomplete="username" maxlength="16" spellcheck="false" /></label>
+              <label class="sp-field">密碼 <input name="password" type="password" autocomplete="new-password" minlength="8" /></label>
+              <label class="sp-field">再次輸入密碼 <input name="password2" type="password" autocomplete="new-password" minlength="8" /></label>
               <!-- opcionales: sin ellas la cuenta no se puede recuperar, y es para siempre (splash.ts) -->
-              <div class="rq-head">Preguntas de seguridad <small>(opcional)</small></div>
-              <label class="sp-check"><input name="questions" type="checkbox" checked />Configurar preguntas para poder recuperar la contraseña si la olvido</label>
-              <small class="sp-note rq-help" id="sp-rq-help">Sin email, si olvidas la contraseña la única forma de recuperar la cuenta son estas 5 respuestas. Recuérdalas o apúntalas en un sitio seguro.</small>
+              <div class="rq-head">安全問題 <small>（可選）</small></div>
+              <label class="sp-check"><input name="questions" type="checkbox" checked />設定安全問題，忘記密碼時可以取回帳戶</label>
+              <small class="sp-note rq-help" id="sp-rq-help">沒有電郵，忘記密碼時只能靠這 5 條答案取回帳戶。請記住或抄低，放在安全的地方。</small>
               <div class="rq-list" data-questions></div>
-              <div class="rq-declined hidden" id="sp-rq-declined">Sin preguntas de seguridad, si pierdes la contraseña no se podrá recuperar la cuenta. Es una decisión permanente: no podrás añadirlas después.</div>
-              <label class="sp-check" id="sp-upload"><input name="upload" type="checkbox" checked />Subir a la cuenta los personajes de este dispositivo</label>
+              <div class="rq-declined hidden" id="sp-rq-declined">沒有安全問題，遺失密碼後便無法取回帳戶。這是永久決定，之後不能補加。</div>
+              <label class="sp-check" id="sp-upload"><input name="upload" type="checkbox" checked />把這部裝置的角色上傳到帳戶</label>
               <div class="sp-error" aria-live="polite"></div>
-              <button class="ro-btn primary sp-submit" type="submit">Crear cuenta</button>
+              <button class="ro-btn primary sp-submit" type="submit">建立帳戶</button>
             </fieldset>
-            <small class="sp-note" id="sp-upload-note">De invitado se suben los personajes, su equipo y sus cartas, pero no los Puntos Kafra ni los minerales; lo subido se puede usar, no comerciar.</small>
+            <small class="sp-note" id="sp-upload-note">以訪客身份上傳的包括角色、裝備和卡片，但不包括卡夫拉點數和礦石；已上傳的可以用，不可以交易。</small>
           </form>
           <!-- mantenimiento (maintenance.ts): por qué no se puede jugar ahora -->
           <small class="sp-maint hidden" id="sp-maint"></small>
-          <small class="sp-soon hidden">Las cuentas llegan muy pronto. De momento, juega como invitado.</small>
+          <small class="sp-soon hidden">帳戶即將推出。現時請以訪客身份遊玩。</small>
           <small class="sp-status" id="sp-version"></small>
         </div>
       </div>
-      <section class="ro-window sp-today" id="sp-today" aria-labelledby="sp-today-title" aria-busy="true" lang="zh-Hant">
+      <section class="ro-window sp-today" id="sp-today" aria-labelledby="sp-today-title" aria-busy="true" lang="zh-Hant" hidden>
         <div class="ro-title sp-today-heading">
           <h2 id="sp-today-title">今日更新</h2>
           <span class="sp-today-meta" data-sp-today-meta hidden></span>
@@ -885,7 +885,7 @@
       </div>
     </div>
 
-    <div id="loading" class="overlay hidden"><div class="loading-ring"></div><div class="loading-text">Cargando assets de Tianwai…</div></div>
+    <div id="loading" class="overlay hidden"><div class="loading-ring"></div><div class="loading-text">正在載入天外素材…</div></div>
 
     <!--/email_off-->
   </body>
