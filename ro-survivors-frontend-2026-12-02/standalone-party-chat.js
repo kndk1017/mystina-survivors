@@ -67,7 +67,7 @@ export function createNativePartyChat({createChat,send,name,releaseKeys,formatEm
   // opens or the window resizes; in battle it belongs at the bottom.
   chat.placeBelowSign=()=>{};
   chat.setParty(true);chat.selectChannel('party');
-  root.insertBefore(note,chat.form);root.style.top='auto';root.lang='zh-Hant';root.setAttribute('aria-label','隊伍與南門組隊聊天');
+  root.insertBefore(note,chat.form);root.style.top='auto';root.lang='zh-Hant';root.setAttribute('aria-label','隊伍與青葉村組隊聊天');
   chat.log.setAttribute('role','log');chat.log.setAttribute('aria-live','polite');chat.log.setAttribute('aria-label','聊天紀錄');
   // Lift the chat and its toggle clear of the skill bar and run items only where
   // they share columns: beside a centred bar on desktop the chat stays at the bottom.
