@@ -11,7 +11,7 @@ export const FALCON_BEHIND = Object.freeze([5, 6, 7]);
 export const FALCON_LIFT = 82;
 
 export function hasFalcon(character) {
-  return FALCON_JOBS.includes(character?.job) && (character?.talents?.[FALCON_TALENT] ?? 0) > 0;
+  return FALCON_JOBS.includes(character?.job);
 }
 
 export function falconRole(dir) {
