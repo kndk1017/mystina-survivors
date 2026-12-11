@@ -151,7 +151,7 @@ export async function mountStandaloneParty({actions,profile,showDialog,hideDialo
     if(!room)return;
     const url=partyInvitationURL(document.baseURI,room.code);
     try {
-      if(navigator.share){await navigator.share({title:"RO Survivors 組隊邀請",text:`一起前往${tripName(room.trip)}！`,url});notice="邀請已分享，等待隊友加入。";}
+      if(navigator.share){await navigator.share({title:"天外倖存者 組隊邀請",text:`一起前往${tripName(room.trip)}！`,url});notice="邀請已分享，等待隊友加入。";}
       else {await navigator.clipboard.writeText(url);notice="邀請連結已複製，貼給隊友即可。";}
     }catch(reason){
       if(reason?.name==="AbortError")return;

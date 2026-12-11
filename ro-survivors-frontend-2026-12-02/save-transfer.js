@@ -329,7 +329,7 @@ export function installSaveTransfer({translate, dialog, describeCharacter, descr
     } catch (error) {
       console.error("Read save", error);
       if (isSelecting()) {
-        showMessage(importTitle(), translate("Elige un archivo JSON de RO Survivors compatible.", "Choose a compatible RO Survivors JSON save.", "請選擇相容的 RO Survivors JSON 存檔。", "Escolha um save JSON compatível de RO Survivors.", "対応する RO Survivors の JSON セーブを選んでください。"));
+        showMessage(importTitle(), translate("Elige un archivo JSON de 天外倖存者 compatible.", "Choose a compatible 天外倖存者 JSON save.", "請選擇相容的 天外倖存者 JSON 存檔。", "Escolha um save JSON compatível de 天外倖存者.", "対応する 天外倖存者 の JSON セーブを選んでください。"));
       }
     } finally {
       importButton.disabled = false;
