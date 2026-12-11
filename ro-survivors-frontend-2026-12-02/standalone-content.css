@@ -211,3 +211,6 @@
 .special-dungeons-window .diff-bank { justify-content: flex-start; margin-top: 0; }
 .special-dungeons-window .diff-note { display: block; margin-top: 6px; }
 body.pad-nav #sd-close { display: none; }
+
+/* 天外倖存者：已移除 job lv 及天賦（隱藏顯示；等級只留 1-100，天賦不再影響玩法） */
+#cp-job-level,.bar.job.cp-exp,#cp-job-exp-text,#cp-points,[data-tab="talents"],#cp-tab-talents,#ins-trees,#inspect [data-tab="job"],#ins-tab-job{display:none !important}

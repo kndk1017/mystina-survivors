@@ -263,7 +263,7 @@ export function installSaveTransfer({translate, dialog, describeCharacter, descr
         const details = document.createElement("details");
         details.open = index === 0;
         const heading = document.createElement("summary");
-        heading.textContent = `${character.name} · ${describeCharacter(character)} · Base Lv ${character.level ?? 1} · Job Lv ${character.jobLevel ?? 1}`;
+        heading.textContent = `${character.name} · ${describeCharacter(character)} · Lv ${character.level ?? 1}`;
         details.appendChild(heading);
         const equipped = describeEquipment(character, inventory);
         const itemList = document.createElement("ul");

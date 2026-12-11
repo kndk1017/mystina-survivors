@@ -135,7 +135,7 @@ export async function mountStandaloneParty({actions,profile,showDialog,hideDialo
         let result=null;
         try{result=abandonRun();}catch{error="無法放棄這一局，請稍後再試。";return back();}
         error="";
-        notice=result?`已放棄並結算：Base EXP +${result.exp}、Job EXP +${result.jobExp}，掉落已存入角色。`:"已放棄未完成的戰鬥。";
+        notice=result?`已放棄並結算：經驗 +${result.exp}，掉落已存入角色。`:"已放棄未完成的戰鬥。";
         if(client&&room?.phase==="lobby")client.setProfile(profile());
         back();
       }},
