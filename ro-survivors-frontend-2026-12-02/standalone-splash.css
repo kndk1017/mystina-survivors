@@ -219,9 +219,10 @@
 .sp-logo{max-width:100%}
 @media (max-width:1000px){.sp-logo-img{width:min(100%,320px)}}
 
-/* 天外倖存者首頁一次過改版（2026-12-11）：背景改用天外角色圖；法律聲明、右上 Wiki／天賦／最新消息、今日更新暫時移除，之後可加回（刪走以下隱藏規則即可）。 */
+/* 天外倖存者首頁一次過改版（2026-12-11）：背景改用天外角色圖；法律聲明、右上 Wiki／天賦／最新消息、今日更新、Discord 連結暫時移除，之後可加回（刪走以下隱藏規則即可）。 */
 .sp-bg{background:url(./splash/tianwai-bg.jpg) 50% 50%/cover no-repeat !important;filter:saturate(1.05) brightness(.85) contrast(1.02)}
 .sp-bg:before{display:none}
 .sp-legal,.sp-meta{display:none !important}
+.sp-links{display:none !important}
 #wiki-btn,#talents-btn,#news-btn{display:none !important}
 #sp-today{display:none !important}
