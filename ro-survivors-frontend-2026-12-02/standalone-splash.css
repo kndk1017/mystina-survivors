@@ -213,3 +213,8 @@
     position: fixed;
   }
 }
+
+/* 天外倖存者首頁標誌圖：置中、限闊、不溢出（手機與桌面） */
+.sp-logo-img{display:block;width:min(100%,380px);height:auto;margin:0 auto;filter:drop-shadow(0 8px 14px rgba(20,40,110,.35))}
+.sp-logo{max-width:100%}
+@media (max-width:1000px){.sp-logo-img{width:min(100%,320px)}}
